@@ -6,6 +6,10 @@ A PyTorch project for learning the governing dynamics of a chaotic double pendul
 
 The double pendulum is a classic nonlinear dynamical system with extreme sensitivity to initial conditions. This repository trains a multilayer perceptron (MLP) to predict the angular accelerations `alpha1` and `alpha2` from the current pendulum state, then compares the neural-network trajectory against the numerical physics simulation side by side.
 
+
+https://github.com/user-attachments/assets/0eb865de-3a02-4425-bd57-1534844e5cef
+
+
 The project includes:
 
 - a generator for synthetic double-pendulum data
