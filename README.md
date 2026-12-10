@@ -115,9 +115,6 @@ The generated data is stored in `double_pendulum.csv` and matches the format exp
 
 This project is designed as a learning and visualization exercise in dynamics modeling. Because the double pendulum is chaotic, even small numeric differences or model inaccuracies can grow rapidly over time, which makes this an interesting benchmark for neural surrogate models in physical systems.
 
-## License
-
-This project does not appear to include a formal license file in the repository. If you plan to reuse or redistribute the code, confirm whether a license applies before publishing or commercial use.
 
 ## Example output
 
